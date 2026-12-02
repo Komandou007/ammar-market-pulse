@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-01T07:45:25.659277+00:00",
+  "updated_at": "2026-12-02T05:01:50.002069+00:00",
   "items": [
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "title": "Hawaii imports fuel to supplement its lone oil refinery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "source": "EIA",
+      "published": "2026-12-01T14:00:00+00:00"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "source": "ECB",
+      "published": "2026-12-01T08:00:00+00:00"
+    },
     {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
@@ -50,14 +68,14 @@
       "published": "2026-11-26T12:30:00+00:00"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25T20:00:00+00:00"
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25T20:00:00+00:00"
     },
@@ -158,28 +176,10 @@
       "published": "2026-11-18T09:00:00+00:00"
     },
     {
-      "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-      "source": "ECB",
-      "published": "2026-11-17T18:30:00+00:00"
-    },
-    {
       "title": "How does EIA account for small differences between energy supply and demand data?",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
       "source": "EIA",
       "published": "2026-11-17T14:00:00+00:00"
-    },
-    {
-      "title": "Agencies extend comment period for proposed third-party risk management guidance",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-13T21:15:00+00:00"
-    },
-    {
-      "title": "Hydropower generation in the Southwest fell to record lows this summer",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-      "source": "EIA",
-      "published": "2026-11-13T14:00:00+00:00"
     }
   ]
 }
