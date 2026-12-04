@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-03T04:49:18.832629+00:00",
+  "updated_at": "2026-12-04T05:36:51.187134+00:00",
   "items": [
+    {
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "source": "EIA",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
     {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
@@ -174,12 +180,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-18T19:00:00+00:00"
-    },
-    {
-      "title": "U.S. natural gas inventories end injection season above normal levels",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-      "source": "EIA",
-      "published": "2026-11-18T14:00:00+00:00"
     }
   ]
 }
