@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-07T22:09:28.512030+00:00",
+  "updated_at": "2026-12-08T07:39:53.703807+00:00",
   "items": [
+    {
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "source": "ECB",
+      "published": "2026-12-08T07:30:00+00:00"
+    },
     {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
@@ -144,12 +150,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25T20:00:00+00:00"
-    },
-    {
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "source": "ECB",
-      "published": "2026-11-25T17:30:00+00:00"
     },
     {
       "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
