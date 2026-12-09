@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-09T04:20:26.160547+00:00",
+  "updated_at": "2026-12-09T18:05:41.883146+00:00",
   "items": [
     {
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "source": "ECB",
+      "published": "2026-12-09T17:30:00+00:00"
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "source": "EIA",
+      "published": "2026-12-09T14:00:00+00:00"
+    },
+    {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "source": "EIA",
       "published": "2026-12-08T14:00:00+00:00"
     },
@@ -12,6 +24,12 @@
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "source": "ECB",
       "published": "2026-12-08T07:30:00+00:00"
+    },
+    {
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source": "EIA",
+      "published": "2026-12-07T14:00:00+00:00"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -134,12 +152,6 @@
       "published": "2026-11-27T09:00:00+00:00"
     },
     {
-      "title": "Meeting of 28-29 October 2026",
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "source": "ECB",
-      "published": "2026-11-26T12:30:00+00:00"
-    },
-    {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
@@ -168,18 +180,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-20T21:15:00+00:00"
-    },
-    {
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-20T15:00:00+00:00"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-19T16:00:00+00:00"
     }
   ]
 }
