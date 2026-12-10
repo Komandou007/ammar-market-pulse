@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-09T18:05:41.883146+00:00",
+  "updated_at": "2026-12-10T07:33:30.020035+00:00",
   "items": [
+    {
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "source": "ECB",
+      "published": "2026-12-10T07:00:00+00:00"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-09T19:00:00+00:00"
+    },
     {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
@@ -146,10 +164,10 @@
       "published": "2026-11-27T14:00:00+00:00"
     },
     {
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "source": "ECB",
-      "published": "2026-11-27T09:00:00+00:00"
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-11-25T20:00:00+00:00"
     },
     {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -158,28 +176,10 @@
       "published": "2026-11-25T20:00:00+00:00"
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-25T20:00:00+00:00"
-    },
-    {
       "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
       "source": "EIA",
       "published": "2026-11-25T14:00:00+00:00"
-    },
-    {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-24T19:00:00+00:00"
-    },
-    {
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-20T21:15:00+00:00"
     }
   ]
 }
