@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-10T07:33:30.020035+00:00",
+  "updated_at": "2026-12-11T00:35:56.859942+00:00",
   "items": [
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-10T16:45:00+00:00"
+    },
     {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -174,12 +180,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25T20:00:00+00:00"
-    },
-    {
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "source": "EIA",
-      "published": "2026-11-25T14:00:00+00:00"
     }
   ]
 }
