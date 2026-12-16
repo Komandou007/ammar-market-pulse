@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-15T13:02:21.190447+00:00",
+  "updated_at": "2026-12-16T06:27:30.611860+00:00",
   "items": [
+    {
+      "title": "Major Economic Indicators Latest Numbers",
+      "url": "https://www.bls.gov/bls/",
+      "source": "BLS",
+      "published": "2026-12-15T13:32:47+00:00"
+    },
     {
       "title": "ECB selects design for new euro banknotes",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -18,12 +24,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "source": "Federal Reserve",
       "published": "2026-12-11T16:00:00+00:00"
-    },
-    {
-      "title": "Major Economic Indicators Latest Numbers",
-      "url": "https://www.bls.gov/bls/",
-      "source": "BLS",
-      "published": "2026-12-11T15:01:02+00:00"
     },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
