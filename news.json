@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-18T04:28:28.799007+00:00",
+  "updated_at": "2026-12-18T10:44:19.555313+00:00",
   "items": [
+    {
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "source": "ECB",
+      "published": "2026-12-18T09:00:00+00:00"
+    },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -174,12 +180,6 @@
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
       "source": "ECB",
       "published": "2026-12-02T08:40:00+00:00"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-12-01T21:00:00+00:00"
     }
   ]
 }
