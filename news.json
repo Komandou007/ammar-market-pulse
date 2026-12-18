@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-18T10:44:19.555313+00:00",
+  "updated_at": "2026-12-18T16:30:12.713344+00:00",
   "items": [
+    {
+      "title": "Major Economic Indicators Latest Numbers",
+      "url": "https://www.bls.gov/bls/",
+      "source": "BLS",
+      "published": "2026-12-18T15:02:04+00:00"
+    },
+    {
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "source": "EIA",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "source": "ECB",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
     {
       "title": "ECB wage tracker at 2.7% in 2027",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
@@ -36,12 +54,6 @@
       "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "source": "ECB",
       "published": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "Major Economic Indicators Latest Numbers",
-      "url": "https://www.bls.gov/bls/",
-      "source": "BLS",
-      "published": "2026-12-17T13:30:36+00:00"
     },
     {
       "title": "Monetary policy decisions",
@@ -168,18 +180,6 @@
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
       "source": "EIA",
       "published": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "title": "ECB publishes new digital euro progress report",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "source": "ECB",
-      "published": "2026-12-02T09:00:00+00:00"
-    },
-    {
-      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "source": "ECB",
-      "published": "2026-12-02T08:40:00+00:00"
     }
   ]
 }
