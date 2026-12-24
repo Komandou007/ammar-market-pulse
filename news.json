@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-24T06:37:41.019958+00:00",
+  "updated_at": "2026-12-24T14:20:42.902736+00:00",
   "items": [
+    {
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "source": "ECB",
+      "published": "2026-12-24T07:00:00+00:00"
+    },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -174,12 +180,6 @@
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
       "source": "ECB",
       "published": "2026-12-04T13:00:00+00:00"
-    },
-    {
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "source": "ECB",
-      "published": "2026-12-04T08:15:00+00:00"
     }
   ]
 }
