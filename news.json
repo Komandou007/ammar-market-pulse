@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-30T17:46:07.131206+00:00",
+  "updated_at": "2026-12-30T22:58:52.565952+00:00",
   "items": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-30T19:00:00+00:00"
+    },
     {
       "title": "Major Economic Indicators Latest Numbers",
       "url": "https://www.bls.gov/bls/",
@@ -174,12 +180,6 @@
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "source": "EIA",
       "published": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "title": "Philip R. Lane: Interview with Le Monde",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "source": "ECB",
-      "published": "2026-12-08T07:30:00+00:00"
     }
   ]
 }
