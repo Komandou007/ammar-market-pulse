@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-30T10:16:59.700588+00:00",
+  "updated_at": "2026-12-30T17:46:07.131206+00:00",
   "items": [
+    {
+      "title": "Major Economic Indicators Latest Numbers",
+      "url": "https://www.bls.gov/bls/",
+      "source": "BLS",
+      "published": "2026-12-30T15:02:04+00:00"
+    },
+    {
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "source": "EIA",
+      "published": "2026-12-30T14:00:00+00:00"
+    },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -48,12 +60,6 @@
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
       "source": "ECB",
       "published": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "title": "Major Economic Indicators Latest Numbers",
-      "url": "https://www.bls.gov/bls/",
-      "source": "BLS",
-      "published": "2026-12-18T15:02:04+00:00"
     },
     {
       "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
@@ -174,12 +180,6 @@
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "source": "ECB",
       "published": "2026-12-08T07:30:00+00:00"
-    },
-    {
-      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "source": "EIA",
-      "published": "2026-12-07T14:00:00+00:00"
     }
   ]
 }
